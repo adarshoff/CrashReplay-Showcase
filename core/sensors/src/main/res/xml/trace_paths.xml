@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only filesDir/traces is exposed, nothing else in app-private storage.
+  A broader path here would hand every temporary grant the run of the sandbox.
+-->
+<paths>
+    <files-path
+        name="traces"
+        path="traces/" />
+</paths>

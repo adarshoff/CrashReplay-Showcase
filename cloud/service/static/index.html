@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrashReplay Cloud</title>
+<link rel="icon" href="/static/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="/static/logo.png" alt=""><div><b>CrashReplay Cloud</b><span>Crash evidence for fleets and insurers</span></div></div>
+  <nav>
+    <button data-tab="incidents" class="on">Incidents</button>
+    <button data-tab="fleet">Fleet coaching</button>
+    <button data-tab="map">Road-risk map</button>
+    <button data-tab="copilot">Claim copilot</button>
+  </nav>
+</header>
+
+<main>
+  <!-- Incidents -->
+  <section id="incidents" class="tab on">
+    <div class="split">
+      <aside class="panel">
+        <h2>Upload a shared record</h2>
+        <p class="muted">The CrashReplay app works offline. A rider exports a trace from the app and chooses to share it here.</p>
+        <form id="upload">
+          <label>Rider name<input name="rider" value="Rider A" required></label>
+          <label>Trace file (.csv)<input type="file" name="trace" accept=".csv,text/csv" required></label>
+          <label>Dashcam clip (optional)<input type="file" name="video" accept="video/*"></label>
+          <button class="primary" type="submit">Upload and analyse</button>
+          <p id="uploadMsg" class="muted"></p>
+        </form>
+        <h2 style="margin-top:24px">Shared records</h2>
+        <ul id="list" class="list"></ul>
+      </aside>
+      <div id="detail" class="panel detail"><p class="muted empty">Select a record, or upload one.</p></div>
+    </div>
+  </section>
+
+  <!-- Fleet -->
+  <section id="fleet" class="tab">
+    <div class="panel">
+      <h2>Fleet coaching</h2>
+      <p class="muted">Totals come from each rider’s shared rides. Gemini turns them into coaching; it never assigns blame.</p>
+      <table id="fleetTable"><thead><tr><th>Rider</th><th>Rides</th><th>Crashes</th><th>Hard brakes</th><th>Swerves</th><th>Average score</th><th></th></tr></thead><tbody></tbody></table>
+      <div id="coach"></div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section id="map" class="tab">
+    <div class="panel">
+      <h2>Road-risk map</h2>
+      <p class="muted">Anonymous points from shared rides: crashes, hard braking, sharp swerves and potholes (sharp vertical jolts the detector rejected as non-crashes).</p>
+      <div class="legend"><span class="dot crash"></span>Crash <span class="dot hard_brake"></span>Hard brake <span class="dot swerve"></span>Swerve <span class="dot pothole"></span>Pothole</div>
+      <div id="mapBox"></div>
+      <p id="mapMsg" class="muted"></p>
+    </div>
+  </section>
+
+  <!-- Copilot -->
+  <section id="copilot" class="tab">
+    <div class="panel chatpanel">
+      <h2>Claim copilot</h2>
+      <p class="muted">Next steps after a crash in India: police, insurer, documents and the claims tribunal. General information, not legal advice.</p>
+      <div class="row">
+        <label>Record<select id="chatIncident"><option value="">None</option></select></label>
+        <label>Language<select id="chatLang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option></select></label>
+      </div>
+      <div id="chat" class="chat"></div>
+      <form id="ask" class="ask"><input id="q" placeholder="e.g. What should I do in the first hour after the crash?" autocomplete="off"><button class="primary">Ask</button></form>
+    </div>
+  </section>
+</main>
+
+<div id="gate" class="gate" hidden>
+  <form id="gateForm" class="panel"><h2>CrashReplay Cloud</h2><p class="muted">Anyone can view shared records. Enter the team passcode to upload or delete one.</p><input id="pass" type="password" placeholder="Passcode"><button class="primary">Open</button></form>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Minimal platform theme. All real styling is done in Compose (ui/theme/Theme.kt);
+  this exists only so the Activity has a NoActionBar window before Compose takes over.
+  Parent is a framework theme on purpose: it needs no extra XML-theme dependency.
+-->
+<resources>
+    <!-- Dark, matching the Compose theme, so launch does not flash white. -->
+    <style name="Theme.CrashReplay" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/iqoo_black</item>
+    </style>
+</resources>

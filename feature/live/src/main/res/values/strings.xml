@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English base strings. Hindi (values-hi) and Tamil (values-ta) land in Phase 8.
+  Copy stays plain and neutral: this screen reports what the sensors deliver.
+-->
+<resources>
+    <!-- Headline -->
+    <string name="live_current_g">%1$s g</string>
+
+    <!-- Graph -->
+    <string name="live_graph_waiting">Waiting for samples…</string>
+    <string name="live_graph_peak">peak %1$s g</string>
+
+    <!-- Controls -->
+    <string name="live_start">Start</string>
+    <string name="live_stop">Stop</string>
+    <string name="live_save">Save last 30 s</string>
+    <string name="live_saved">Saved %1$s — %2$d samples, %3$.1f s. Also in Incidents as a moment.</string>
+    <string name="live_share">Share</string>
+    <string name="live_save_failed">Could not save: %1$s</string>
+
+    <!-- Sample rates -->
+    <string name="live_rates_title">Sample rates (measured)</string>
+    <string name="live_near_miss_title">This ride</string>
+    <string name="live_near_miss_harsh">Harsh braking or acceleration: %1$d</string>
+    <string name="live_near_miss_swerves">Sharp swerves: %1$d</string>
+    <string name="live_near_miss_note">Counted on this phone. No time or place is kept.</string>
+    <string name="live_rate_fused">Fused IMU</string>
+    <string name="live_rate_accelerometer">Accelerometer</string>
+    <string name="live_rate_linear">Linear acceleration</string>
+    <string name="live_rate_gyroscope">Gyroscope</string>
+    <string name="live_rate_rotation">Rotation vector</string>
+    <string name="live_hz">%1$.0f Hz</string>
+
+    <!-- GPS -->
+    <string name="live_gps_title">GPS</string>
+    <string name="live_gps_no_permission">Location permission not granted — recording IMU only.</string>
+    <string name="live_gps_disabled">GPS is turned off on this device.</string>
+    <string name="live_gps_searching">Searching for a fix…</string>
+    <string name="live_gps_fix">Fix acquired.</string>
+    <string name="live_gps_satellites">%1$d satellites used in fix</string>
+    <string name="live_gps_accuracy">Accuracy ±%1$.0f m</string>
+    <string name="live_gps_speed">Speed %1$.1f km/h</string>
+
+    <!-- Buffer -->
+    <string name="live_buffer_title">Rolling buffer</string>
+    <string name="live_buffer_summary">%1$.1f s · %2$d IMU samples · %3$d GPS fixes</string>
+
+    <!-- Warnings -->
+    <string name="live_linear_fallback">No hardware linear-acceleration sensor; gravity removed via %1$s. Accuracy may be lower.</string>
+
+    <!-- Trace replay (debug menu). DESIGN.md constraint #4. -->
+    <string name="live_load_trace">Load trace</string>
+    <string name="trace_picker_title">Load a trace</string>
+    <string name="trace_picker_subtitle">Runs the pipeline from a file instead of live sensors.</string>
+    <string name="trace_picker_open_file">Open a CSV from this device…</string>
+    <string name="trace_picker_empty">No traces found.</string>
+    <string name="trace_origin_bundled">Synthetic scenario</string>
+    <string name="trace_origin_saved">Saved recording</string>
+    <string name="trace_origin_imported">Imported</string>
+    <string name="trace_play">Play</string>
+    <string name="trace_loaded">Playing %1$s — %2$d samples, %3$.1f s</string>
+    <string name="trace_load_failed">Could not load trace: %1$s</string>
+    <string name="playback_title">Replaying %1$s</string>
+    <string name="playback_position">%1$.1f s / %2$.1f s</string>
+    <string name="playback_speed">%1$.2fx</string>
+    <string name="playback_exit">Exit replay</string>
+    <string name="trace_detect">Detect crash</string>
+    <string name="trace_detect_failed">Could not run detection: %1$s</string>
+    <string name="live_dashcam_title">Dashcam</string>
+    <string name="live_dashcam_off">Off. Turn on to record the road with the rear camera while recording runs. Video is kept only with a saved incident.</string>
+    <string name="live_dashcam_ready">Ready. Starts with recording.</string>
+    <string name="live_dashcam_starting">Starting the camera…</string>
+    <string name="live_dashcam_recording">Recording video with the sensors. No sound is recorded.</string>
+    <string name="live_hint_recording">Recording. Keep CrashReplay open; swiping it away from Recent apps stops recording.</string>
+    <string name="live_hint_paused">Not recording. In Demo Mode recording pauses after each crash: tap Start for the next test.</string>
+</resources>

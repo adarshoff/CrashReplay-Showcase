@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      CrashCapture buzzes the phone when an incident is saved, so the permission is
+      declared beside the code that needs it rather than borrowed from :core:sensors.
+      Without this, module lint is right that the call can throw, and a real
+      SecurityException on the first trigger is exactly how it was found.
+    -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+</manifest>

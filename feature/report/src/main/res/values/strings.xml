@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Screen copy for the report feature. The report BODY is not here: it is built in
+  ReportPhrases, because its sentences take verified numbers and have to be
+  unit-tested without an Android runtime. These are the buttons around it.
+-->
+<resources>
+    <string name="report_title">Report</string>
+    <string name="report_share_title">Share report</string>
+
+    <string name="report_loading">Preparing the report…</string>
+    <string name="report_language_label">Second language</string>
+    <string name="report_language_none">English only</string>
+
+    <string name="report_generate">Create PDF</string>
+    <string name="report_generating">Writing the PDF…</string>
+    <string name="report_share">Share</string>
+    <string name="report_written">Saved as %1$s</string>
+
+    <string name="report_source_model">Summary written on this device by the language model, checked for neutral wording.</string>
+    <string name="report_source_template">Summary uses the standard neutral wording. %1$s</string>
+    <string name="report_prose_cost">%1$d ms on %2$s, %3$d attempt(s)</string>
+
+    <string name="report_preview">Preview</string>
+    <string name="report_retry">Try again</string>
+</resources>

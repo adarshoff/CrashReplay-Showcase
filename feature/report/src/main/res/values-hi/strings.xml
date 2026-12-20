@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_title">रिपोर्ट</string>
+    <string name="report_share_title">रिपोर्ट साझा करें</string>
+
+    <string name="report_loading">रिपोर्ट तैयार की जा रही है…</string>
+    <string name="report_language_label">दूसरी भाषा</string>
+    <string name="report_language_none">केवल अंग्रेज़ी</string>
+
+    <string name="report_generate">PDF बनाएँ</string>
+    <string name="report_generating">PDF लिखी जा रही है…</string>
+    <string name="report_share">साझा करें</string>
+    <string name="report_written">%1$s के रूप में सहेजी गई</string>
+
+    <string name="report_source_model">सारांश इसी डिवाइस पर भाषा मॉडल ने लिखा; तटस्थ शब्दों के लिए इसकी जाँच की गई।</string>
+    <string name="report_source_template">सारांश में मानक तटस्थ शब्दावली का उपयोग किया गया है। %1$s</string>
+    <string name="report_prose_cost">%2$s पर %1$d मि.से., %3$d प्रयास</string>
+
+    <string name="report_preview">पूर्वावलोकन</string>
+    <string name="report_retry">फिर से कोशिश करें</string>
+</resources>

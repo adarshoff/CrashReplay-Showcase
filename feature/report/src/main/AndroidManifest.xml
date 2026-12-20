@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!--
+          Grants a short lived read URI for one generated report when the user taps
+          Share. Not exported, no permission held at rest: every grant is per Intent
+          and expires (DESIGN.md constraint #3).
+        -->
+        <provider
+            android:name="com.crashreplay.feature.report.ReportFileProvider"
+            android:authorities="${applicationId}.reports"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/report_paths" />
+        </provider>
+    </application>
+
+</manifest>

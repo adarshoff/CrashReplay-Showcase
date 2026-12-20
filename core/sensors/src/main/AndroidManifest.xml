@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Sensors. HIGH_SAMPLING_RATE_SENSORS is an install-time permission and is what
+      allows rates above ~200 Hz on Android 12+ (DESIGN.md, Tech stack).
+    -->
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" />
+
+    <!-- GPS only. No network provider, so this works offline / in airplane mode. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!--
+      Haptic confirmation that an impact was caught. A normal permission, granted at
+      install. Missing it threw a SecurityException on the first real hardware
+      trigger: the incident still saved, but the rider got no feedback.
+    -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!--
+      The step detector, to tell a person walking (or falling while walking) from a
+      rider. A runtime permission from Android 10; without it no crash is ever
+      ignored for footsteps, so declining it costs nothing but that filter.
+    -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.sensor.gyroscope"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+
+    <application>
+        <service
+            android:name=".RecorderService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!--
+          Grants a short-lived read URI for one exported trace when the user taps
+          Share. Not exported, no permission granted at rest: every grant is
+          per-Intent and expires (DESIGN.md constraint #3).
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.traces"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/trace_paths" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,19 @@
+# Normalise to LF in the repo; check out native on Windows.
+* text=auto
+
+# gradlew is executed by /bin/sh -- it must keep LF endings everywhere.
+gradlew text eol=lf
+*.sh text eol=lf
+
+gradlew.bat text eol=crlf
+
+# Recorded and synthetic sensor traces: LF so checked-in traces stay byte-identical
+# to what SyntheticTraceGenerator produces (Phase 2 tests compare them).
+*.csv text eol=lf
+
+*.jar binary
+*.apk binary
+*.aab binary
+*.png binary
+*.jpg binary
+*.pdf binary

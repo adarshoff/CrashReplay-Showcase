@@ -1,0 +1,13 @@
+Copyright (c) 2026 Adarsh Velmurugan. All rights reserved.
+
+This repository is published for viewing and evaluation only.
+
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, sell, or create derivative works from any part of this software,
+its documentation, designs or data, in whole or in part, without prior
+written permission from the copyright holder.
+
+Third-party components keep their own licences (for example whisper.cpp,
+under third_party/, is MIT-licensed).
+
+For permission or licensing enquiries: theadarsh.ai@gmail.com

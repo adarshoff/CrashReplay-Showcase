@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_title">அறிக்கை</string>
+    <string name="report_share_title">அறிக்கையைப் பகிர்</string>
+
+    <string name="report_loading">அறிக்கை தயாராகிறது…</string>
+    <string name="report_language_label">இரண்டாவது மொழி</string>
+    <string name="report_language_none">ஆங்கிலம் மட்டும்</string>
+
+    <string name="report_generate">PDF உருவாக்கு</string>
+    <string name="report_generating">PDF எழுதப்படுகிறது…</string>
+    <string name="report_share">பகிர்</string>
+    <string name="report_written">%1$s எனச் சேமிக்கப்பட்டது</string>
+
+    <string name="report_source_model">சுருக்கத்தை இந்தச் சாதனத்தில் மொழி மாதிரி எழுதியது; நடுநிலையான சொற்களுக்காகச் சரிபார்க்கப்பட்டது.</string>
+    <string name="report_source_template">சுருக்கம் நிலையான நடுநிலைச் சொற்களைப் பயன்படுத்துகிறது. %1$s</string>
+    <string name="report_prose_cost">%2$s இல் %1$d மி.வி., %3$d முயற்சி</string>
+
+    <string name="report_preview">முன்னோட்டம்</string>
+    <string name="report_retry">மீண்டும் முயற்சி</string>
+</resources>

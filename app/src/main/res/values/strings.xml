@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English base strings. Hindi (values-hi) and Tamil (values-ta) are added in Phase 8
+  when the report becomes bilingual (see DESIGN.md, Coding rules).
+  UI copy must stay neutral: "data shows", "consistent with", never "you caused".
+-->
+<resources>
+    <string name="app_name">CrashReplay</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_live">Live</string>
+    <string name="nav_incidents">Incidents</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_about">About</string>
+
+    <!-- Placeholder screens (replaced in Phase 1 / Phase 3) -->
+    <string name="incidents_title">Incidents</string>
+    <string name="incidents_empty">No incidents recorded yet. Start recording on the Live tab; a detected impact is saved here automatically.</string>
+    <string name="incident_moment">Saved moment — no impact</string>
+    <string name="incident_peak">%1$.1f g horizontal peak</string>
+    <string name="incident_detail">%1$s preset · %2$.0f g/s jerk · %3$d ms pulse · confidence %4$.2f</string>
+    <string name="incident_data">%1$d IMU samples · %2$d GPS fixes · %3$.1f s window</string>
+    <string name="incident_open">Tap to replay</string>
+    <string name="demo_mode_title">Demo Mode</string>
+    <string name="demo_mode_on">Low thresholds armed — a firm bump will register as an impact.</string>
+    <string name="demo_mode_off">Road thresholds. Turn on for the chair demo.</string>
+
+    <!-- About / Privacy -->
+    <string name="about_title">About &amp; Privacy</string>
+    <string name="about_intro">CrashReplay records motion and location data on this phone only. Nothing is uploaded. Data leaves the device solely when you tap Share.</string>
+    <string name="about_permissions_header">Permissions declared by this app</string>
+    <string name="about_permissions_empty">This app declares no permissions.</string>
+    <string name="about_no_internet_yes">No INTERNET permission — this app cannot reach the network.</string>
+    <string name="about_no_internet_no">Works offline. Data leaves this phone only when you tap “Send to CrashReplay Cloud” on an incident, and you see what is sent first.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_airplane_on">Airplane mode is on</string>
+    <string name="about_airplane_off">Airplane mode is off</string>
+    <string name="about_airplane_body">Recording, replay, speech recognition, statement checking and the report all work the same with every radio off.</string>
+    <string name="about_ai_header">On-device AI</string>
+    <string name="about_ai_role">The language model only sorts the spoken statement into fixed claim types and words the report from facts already checked. It never sees the sensor data and never decides what happened; the app\'s own code checks every claim.</string>
+    <string name="about_llm_title">Language model</string>
+    <string name="about_stt_title">Speech recognition</string>
+    <string name="about_model_name">%1$s · %2$s</string>
+    <string name="about_model_missing">No model installed. Features that need it say so; everything else works.</string>
+    <string name="about_model_dir">Looked for in %1$s</string>
+    <string name="about_model_not_loaded">Not loaded yet. It loads the first time a statement is checked.</string>
+    <string name="about_llm_runs_on">Running on this phone\'s %1$s</string>
+    <string name="about_llm_tried">Tried and skipped — %1$s</string>
+    <string name="about_llm_load">Load now</string>
+    <string name="about_llm_loading">Loading the model…</string>
+    <string name="about_stt_runs_on">Runs on this phone\'s CPU</string>
+    <string name="about_model_load">Loaded in %1$.1f s</string>
+    <string name="about_llm_last">Last answer took %1$.1f s</string>
+    <string name="about_stt_last">Last statement: %1$.1f s of speech transcribed in %2$.1f s</string>
+    <string name="about_import_hint">No adb? Send the model files to this phone (for example with vivo Office Kit file transfer), then pick them here.</string>
+    <string name="about_import_button">Import model files</string>
+    <string name="about_import_busy">Copying the model files…</string>
+    <string name="about_import_done">Imported %1$s (%2$d MB)</string>
+    <string name="about_import_rejected">Not a model file, skipped: %1$s</string>
+    <string name="about_import_failed">Could not import %1$s: %2$s</string>
+    <string name="about_storage_header">Storage</string>
+    <string name="about_storage_title">Encrypted, on this phone only</string>
+    <string name="about_storage_body">Sensor recordings, photos and statements are kept in the app\'s private storage, encrypted with AES-256-GCM using a key held in the Android Keystore. The incident list itself (times and peak readings) is in the app\'s private database.</string>
+    <string name="incident_from_trace">Test incident, created from a trace file, not a live recording</string>
+</resources>

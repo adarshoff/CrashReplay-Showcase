@@ -1,0 +1,5 @@
+# Copied from cloud/engine/build/install/engine before each deploy.
+engine/
+local_data/
+__pycache__/
+.venv/

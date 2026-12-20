@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recorder_channel_name">Recording</string>
+    <string name="recorder_channel_description">Shown while CrashReplay is buffering sensor data.</string>
+    <string name="recorder_notification_title">CrashReplay is recording</string>
+    <string name="recorder_notification_starting">Starting sensors…</string>
+    <string name="recorder_notification_running">%1$d Hz · %2$d s buffered</string>
+    <string name="recorder_notification_stop">Stop</string>
+    <string name="trace_share_title">Share trace</string>
+</resources>

@@ -1,0 +1,27 @@
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+.cxx/
+captures/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# On-device model files are never committed -- see docs/models.md
+*.gguf
+*.bin
+*.task
+*.tflite
+*.litertlm
+models/
+
+# Bundled into the debug APK from testdata/ at build time; never copied here.
+app/src/debug/assets/
+
+# JVM crash dumps (a forked test VM that failed to start leaves these behind)
+hs_err_pid*.log
+replay_pid*.log

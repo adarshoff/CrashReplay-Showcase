@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug builds only. Merged into the debug manifest; absent from release.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Transcribes a WAV from the app's own folder; see TranscribeReceiver. -->
+        <receiver
+            android:name=".debug.TranscribeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.crashreplay.app.DEBUG_TRANSCRIBE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Writes recent incidents' traces as CSV; see ExportIncidentsReceiver. -->
+        <receiver
+            android:name=".debug.ExportIncidentsReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.crashreplay.app.DEBUG_EXPORT_INCIDENTS" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
