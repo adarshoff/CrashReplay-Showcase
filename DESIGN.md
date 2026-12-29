@@ -9,7 +9,7 @@ and impact direction/force. The rider can add photos, a number-plate scan and a 
 statement. A local LLM checks the statement against the sensor timeline and writes a
 neutral incident report in English plus one Indian language.
 
-Target: iQOO Hackathon 2026 (phone-first, on-device AI). Demo device: iQOO 15
+Target: phone-first, on-device AI. Primary test device: iQOO 15
 (Snapdragon, NPU). Only ONE phone is available.
 
 ## Non-negotiable constraints

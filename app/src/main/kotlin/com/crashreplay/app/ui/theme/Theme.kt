@@ -18,9 +18,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /*
- * An iQOO-style look for the hackathon build: performance black, electric blue, and
- * the blue / indigo / red "Legend" racing stripe as the signature. These are our own
- * approximations of that style -- no logo or brand asset is used.
+ * A performance look: black, electric blue, and a blue / indigo / red racing
+ * stripe as the signature. No logo or brand asset is used.
  *
  * Dark only, on purpose. It is the look, and it is also the right default for an app
  * opened at a roadside, often at night. The PDF report is unaffected: evidence stays
