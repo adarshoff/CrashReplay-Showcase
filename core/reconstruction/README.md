@@ -14,6 +14,6 @@ Only the shared data formats are published here (`Claim`, `EventTimeline`,
 `SyntheticTraceWriter`), so the rest of the app can be read in full.
 
 Because the engine is withheld, this repository does not build on its own. The complete
-source is available to competition evaluators on request: theadarsh.ai@gmail.com
+source is available to evaluators on request: theadarsh.ai@gmail.com
 
 Copyright (c) 2026 Adarsh Velmurugan. All rights reserved. See `LICENSE`.
